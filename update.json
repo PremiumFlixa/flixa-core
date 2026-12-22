@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.12",
+  "versionCode": 11,
+  "versionName": "1.0.11",
   "forceUpdate": true,
   "apkUrl": "https://github.com/PremiumFlixa/flixa-core/releases/download/v1.0.12/app-release.apk",
   "releaseNotes": "• เพิ่มระบบเข้าสู่ระบบและจำกัด 3 เครื่องต่อบัญชี\n• ปรับปรุงประสิทธิภาพการเล่นวิดีโอและแก้ไขแหล่งข้อมูล"
